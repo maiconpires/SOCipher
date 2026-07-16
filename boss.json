@@ -1,0 +1,9 @@
+{
+	"name": "SOCipher",
+	"description": "A simple library for encrypting and decrypting sensitive data",
+	"version": "1.0.0",
+	"homepage": "https://www.youtube.com/@maiconserip",
+	"mainsrc": "./src",
+	"projects": [],
+	"dependencies": {}
+}

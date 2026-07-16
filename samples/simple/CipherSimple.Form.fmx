@@ -1,0 +1,173 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 612
+  ClientWidth = 395
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object edtText: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    Align = Top
+    TabOrder = 1
+    TextSettings.Font.Size = 16.000000000000000000
+    Position.X = 10.000000000000000000
+    Position.Y = 78.000000000000000000
+    Margins.Left = 10.000000000000000000
+    Margins.Right = 10.000000000000000000
+    Size.Width = 375.000000000000000000
+    Size.Height = 34.000000000000000000
+    Size.PlatformDefault = False
+    StyledSettings = [Family, Style, FontColor]
+  end
+  object Label1: TLabel
+    Align = Top
+    StyledSettings = [Family, Style, FontColor]
+    Margins.Left = 10.000000000000000000
+    Margins.Top = 15.000000000000000000
+    Margins.Right = 10.000000000000000000
+    Position.X = 10.000000000000000000
+    Position.Y = 55.000000000000000000
+    Size.Width = 375.000000000000000000
+    Size.Height = 23.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 16.000000000000000000
+    Text = 'Text: '
+    TabOrder = 3
+  end
+  object Rectangle1: TRectangle
+    Align = Top
+    Fill.Color = claCornflowerblue
+    Size.Width = 395.000000000000000000
+    Size.Height = 40.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    object lblTitle: TLabel
+      Align = Center
+      StyledSettings = [Family, Style]
+      Size.Width = 690.000000000000000000
+      Size.Height = 23.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 18.000000000000000000
+      TextSettings.FontColor = claWhite
+      TextSettings.HorzAlign = Center
+      Text = 'SOCipher Sample'
+      TabOrder = 0
+    end
+  end
+  object Label2: TLabel
+    Align = Top
+    StyledSettings = [Family, Style, FontColor]
+    Margins.Left = 10.000000000000000000
+    Margins.Top = 15.000000000000000000
+    Margins.Right = 10.000000000000000000
+    Position.X = 10.000000000000000000
+    Position.Y = 127.000000000000000000
+    Size.Width = 375.000000000000000000
+    Size.Height = 23.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 16.000000000000000000
+    Text = 'Cipher Text:'
+    TabOrder = 2
+  end
+  object edtCipherText: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    Align = Top
+    TabOrder = 0
+    TextSettings.Font.Size = 16.000000000000000000
+    Position.X = 10.000000000000000000
+    Position.Y = 150.000000000000000000
+    Margins.Left = 10.000000000000000000
+    Margins.Right = 10.000000000000000000
+    Size.Width = 375.000000000000000000
+    Size.Height = 34.000000000000000000
+    Size.PlatformDefault = False
+    StyledSettings = [Family, Style, FontColor]
+  end
+  object Memo1: TMemo
+    Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+    DataDetectorTypes = []
+    TextSettings.WordWrap = True
+    Align = Top
+    Margins.Left = 10.000000000000000000
+    Margins.Right = 10.000000000000000000
+    Position.X = 10.000000000000000000
+    Position.Y = 254.000000000000000000
+    Size.Width = 375.000000000000000000
+    Size.Height = 248.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 5
+    Viewport.Width = 371.000000000000000000
+    Viewport.Height = 244.000000000000000000
+  end
+  object Layout1: TLayout
+    Align = Top
+    Margins.Left = 10.000000000000000000
+    Margins.Top = 10.000000000000000000
+    Margins.Right = 10.000000000000000000
+    Margins.Bottom = 10.000000000000000000
+    Position.X = 10.000000000000000000
+    Position.Y = 194.000000000000000000
+    Size.Width = 375.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 7
+    object btnEncrypt: TButton
+      Align = Left
+      Size.Width = 153.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      Text = 'Encrypt'
+      TextSettings.Trimming = None
+      OnClick = btnEncryptClick
+    end
+    object btnDecrypt: TButton
+      Align = Right
+      Position.X = 222.000000000000000000
+      Size.Width = 153.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      Text = 'Dencrypt'
+      TextSettings.Trimming = None
+      OnClick = btnDecryptClick
+    end
+  end
+  object Layout2: TLayout
+    Align = Top
+    Margins.Left = 10.000000000000000000
+    Margins.Top = 10.000000000000000000
+    Margins.Right = 10.000000000000000000
+    Margins.Bottom = 10.000000000000000000
+    Position.X = 10.000000000000000000
+    Position.Y = 512.000000000000000000
+    Size.Width = 375.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 6
+    object btnSaveToFile: TButton
+      Align = Left
+      Size.Width = 153.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      Text = 'Save To File'
+      TextSettings.Trimming = None
+      OnClick = btnSaveToFileClick
+    end
+    object btnLoadFromFile: TButton
+      Align = Right
+      Position.X = 222.000000000000000000
+      Size.Width = 153.000000000000000000
+      Size.Height = 50.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      Text = 'Load From File'
+      TextSettings.Trimming = None
+      OnClick = btnLoadFromFileClick
+    end
+  end
+end

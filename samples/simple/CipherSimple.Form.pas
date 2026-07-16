@@ -15,8 +15,6 @@ type
     Label1: TLabel;
     lblTitle: TLabel;
     Rectangle1: TRectangle;
-    Label2: TLabel;
-    edtCipherText: TEdit;
     btnDecrypt: TButton;
     Memo1: TMemo;
     Layout1: TLayout;
